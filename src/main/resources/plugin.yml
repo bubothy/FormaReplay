@@ -1,0 +1,12 @@
+name: FormaReplay
+version: 0.1.0
+main: dev.forma.replay.FormaReplay
+api-version: '26.3'
+softdepend: [Geyser-Spigot, floodgate]
+commands:
+  replay:
+    description: Manage recordings and playback
+    permission: formareplay.use
+permissions:
+  formareplay.use:
+    default: op
